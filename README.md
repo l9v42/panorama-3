@@ -1,10 +1,12 @@
 [![Panorama 3 • Le film sur la piste d’Italy, 2 min 15](carnet/fiche-fr.jpg)](https://l9v42.github.io/panorama-3/#film)
 
 <p align="center">
-  <a href="https://l9v42.github.io/panorama-3/#film"><strong>Voir le film</strong></a>　  ·　  <a href="https://l9v42.github.io/panorama-3/#galerie">10 photos en jeu</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/#essais">Comparaisons</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/#licence">Disponibilité</a>　  ·　  <a href="README.en.md">English</a>
+  <a href="https://l9v42.github.io/panorama-3/#film"><strong>Voir le film</strong></a>　  ·　  <a href="https://l9v42.github.io/panorama-3/#galerie">10 photos en jeu</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/#essais">Comparaisons</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/#discord">Discord · l9v4</a>　  ·　  <a href="README.en.md">English</a>
 </p>
 
 # Panorama 3 pour BeamNG.drive
+
+**Envie de rouler avec Panorama 3 ?** [Ajoute-moi sur Discord](https://discord.com/channels/@me) avec le pseudo **`l9v4`**. Je t’envoie les fichiers gratuitement en message privé. [Comment me trouver](https://l9v42.github.io/panorama-3/#discord)
 
 Un pick-up traverse la terre, s’arrête sous la pluie, puis repart. Quel pneu se nettoie en premier ? Les traces sont-elles encore là au retour ? Ce carnet présente les essais de **Panorama 3**, un mod indépendant qui relie météo, état du sol et contact des roues.
 
@@ -48,17 +50,17 @@ Le film a été tourné sur **Italy**, avec quatre véhicules. Il comprend des r
 - **Eau et traces.** Le sillage se calcule au voisinage du véhicule. Les traces restent en mémoire dans la limite de la session et de la capacité disponible. Les instruments dépendent des données du véhicule.
 
 <details>
-<summary><strong>Reproduire les essais avec une installation autorisée</strong></summary>
+<summary><strong>Refaire les essais sur Italy</strong></summary>
 
 En conduite libre solo, ouvre **F9 → Sillage**. Commence sur Italy avec le pick-up de série. Compare une piste sèche et un sol meuble réglé sur humide. Dans la neige, coupe la chute en laissant la couche au sol. Reviens ensuite sur ta trajectoire. Désactive le creusement avant de quitter la carte pour restaurer le terrain. Évite de sauvegarder une carte modifiée dans l’éditeur.
 
 </details>
 
-## Disponibilité
+## Recevoir le mod
 
-**Ventes fermées · 25 € prévus en un paiement.** La licence envisagée couvre une personne, un PC Windows à la fois, les mises à jour de Panorama 3 et le transfert sur demande. BeamNG.drive est vendu séparément. La caisse d’essai livre une démonstration distincte. Ce dépôt contient la documentation et les médias. Aucun fichier du mod ni aucune clé n’y est distribué.
+Dans [Discord](https://discord.com/channels/@me), ouvre **Amis → Ajouter** et saisis `l9v4`. Après acceptation, écris-moi simplement « Salut, j’aimerais essayer Panorama 3 sur BeamNG.drive ». Je t’enverrai les fichiers en privé. Tu peux aussi [suivre le projet sur Ko-fi](https://ko-fi.com/l9v40).
 
-[Suivre les essais sur Ko-fi](https://ko-fi.com/l9v40) · Un don ne réserve aucune licence.
+Ce dépôt contient la vitrine, les films et les résultats des essais. Le mod et son code restent privés.
 
 ---
 

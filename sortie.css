@@ -1,0 +1,20 @@
+.discordnav{color:var(--accent)}
+.meet{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,8vw,148px)}
+.meet>div{min-width:0}
+.meet h2{max-width:13ch;line-height:1.13}
+.meet h2+p{margin:1.25em 0;max-width:42ch}
+.meet p,.meet q{color:var(--mute)}
+.meet .cta{margin-top:24px}
+.person{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:27em;border-block:1px solid var(--line);padding-block:22px}
+.person small{display:block;color:var(--mute);padding:0;border:0}
+#handle{font:600 clamp(38px,5.6vw,82px)/1.18 var(--mono);letter-spacing:-.06em;user-select:all;color:var(--paper)}
+.copy{font:600 15px/1.35 'Segoe UI',sans-serif;color:var(--paper);border:1px solid #ffffff68;border-radius:4px;padding:12px 16px;background:none;min-height:44px}
+.copy:before{content:'';display:inline-block;width:10px;height:12px;border:1px solid;border-radius:2px;box-shadow:-3px 3px var(--ink),-4px 4px 0 -0.5px currentColor;margin-right:10px}
+.copy:hover,.copy.copied{color:var(--accent);border-color:var(--accent)}
+.copy.message{display:block;margin-top:17px}
+.meet .notice{font:14px/1.5 var(--mono);color:var(--accent);margin-top:14px;min-height:1.5em}
+.handover q{display:block;font-style:italic;user-select:all}
+.meet .handover .note{margin-top:14px}
+@media(max-width:850px){.meet{grid-template-columns:1fr;gap:20px}.person{max-width:none}.meet h2{max-width:none}.meet h2+p{max-width:55ch}}
+@media(max-width:500px){.person{gap:10px}.person small{font-size:11px}.person .copy{padding:10px;font-size:13px}.meet .handover{margin-top:0}.meet .handover li{gap:15px}.hero .contactLink{margin-left:12px}.meet h2{max-width:15ch}}
+@media(max-width:375px){.hero .lead .contactLink{margin-left:0;display:table}}

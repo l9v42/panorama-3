@@ -1,10 +1,12 @@
 [![Panorama 3 • Watch the 2 min 15 s film on Italy](carnet/fiche-en.jpg)](https://l9v42.github.io/panorama-3/en/#film)
 
 <p align="center">
-  <a href="https://l9v42.github.io/panorama-3/en/#film"><strong>Watch the film</strong></a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#galerie">10 in-game stills</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#essais">Comparisons</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#licence">Availability</a>　  ·　  <a href="README.md">Français</a>
+  <a href="https://l9v42.github.io/panorama-3/en/#film"><strong>Watch the film</strong></a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#galerie">10 in-game stills</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#essais">Comparisons</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#discord">Discord · l9v4</a>　  ·　  <a href="README.md">Français</a>
 </p>
 
 # Panorama 3 for BeamNG.drive
+
+**Want to try Panorama 3?** [Add me on Discord](https://discord.com/channels/@me) as **`l9v4`**. I’ll send you the files for free in a private message. [How to find me](https://l9v42.github.io/panorama-3/en/#discord)
 
 A pickup crosses dirt, stops in the rain and sets off again. Which tyre clears first? Are its tracks still there on the return trip? These field notes document **Panorama 3**, an independent mod connecting weather, ground conditions and wheel contact.
 
@@ -48,17 +50,17 @@ The film follows four vehicles across **Italy**. It features slow motion, sound 
 - **Water and tracks.** The wake is local to the vehicle. Tracks use a finite memory budget within the current session. Instrument readings depend on the data supplied by the car.
 
 <details>
-<summary><strong>Reproduce the tests with an authorised installation</strong></summary>
+<summary><strong>Repeat the tests on Italy</strong></summary>
 
 In single-player free roam, open **F9 → Sillage**. Start with the stock pickup on Italy. Compare a dry trail with soft ground set to wet. With snow on the ground, stop the snowfall and retrace your route. Turn digging off to restore the ground before leaving the map. Avoid saving an edited map in the world editor.
 
 </details>
 
-## Availability
+## Get the mod
 
-**Sales closed · €25 planned as a single payment.** The intended personal licence covers one Windows PC at a time, Panorama 3 updates and transfers on request. BeamNG.drive is sold separately. Test checkout delivers a separate demo. This repository contains documentation and media. It distributes no mod files or licence keys.
+In [Discord](https://discord.com/channels/@me), open **Friends → Add Friend** and enter `l9v4`. Once accepted, send me a message like “Hi, I’d like to try Panorama 3 in BeamNG.drive”. I’ll send the files to you privately. You can also [follow the project on Ko-fi](https://ko-fi.com/l9v40).
 
-[Follow development on Ko-fi](https://ko-fi.com/l9v40) · A donation does not reserve a licence.
+This repository hosts the site, films and test results. The mod and its source stay private.
 
 ---
 
