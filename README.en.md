@@ -1,0 +1,65 @@
+[![Panorama 3 • Watch the 2 min 15 s film on Italy](carnet/fiche-en.jpg)](https://l9v42.github.io/panorama-3/en/#film)
+
+<p align="center">
+  <a href="https://l9v42.github.io/panorama-3/en/#film"><strong>Watch the film</strong></a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#galerie">10 in-game stills</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#essais">Comparisons</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#licence">Availability</a>　  ·　  <a href="README.md">Français</a>
+</p>
+
+# Panorama 3 for BeamNG.drive
+
+A pickup crosses dirt, stops in the rain and sets off again. Which tyre clears first? Are its tracks still there on the return trip? These field notes document **Panorama 3**, an independent mod connecting weather, ground conditions and wheel contact.
+
+**Development build** &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; BeamNG.drive 0.41 &nbsp;·&nbsp; Direct3D 12 &nbsp;·&nbsp; English and French
+
+## Following the pickup
+
+[![A pickup scatters grit and dust as it accelerates](carnet/poussiere.webp)](https://l9v42.github.io/panorama-3/en/#vue-poussiere)
+
+**00:32 · Dry track.** Watch the first grains lift behind the wheel, then follow the dust that hangs in the air. [Find this scene in the gallery ↗](https://l9v42.github.io/panorama-3/en/#vue-poussiere)
+
+| 00:43　Soft ground | 00:53　Deposits |
+|:---|:---|
+| [![A spinning rear wheel in a rut](carnet/petits/sillon.webp)](https://l9v42.github.io/panorama-3/en/#vue-sillon) | [![Mud on lower doors and tyres](carnet/petits/depot.webp)](https://l9v42.github.io/panorama-3/en/#vue-depot) |
+| The terrain grid limits rut depth on compatible surfaces. | Mud collects near the sills. The pattern varies by vehicle. |
+
+## Two tyres in the same shower
+
+The truck stays parked. The wind reverses at **75 seconds**. Each line shows how much simulated dirt remains relative to that tyre’s starting load.
+
+[![Over 116 seconds. At 75 seconds tyre A holds 40% and B holds 98.4%. After the reversal B falls to 60.9%.](carnet/pluie-en.svg)](https://l9v42.github.io/panorama-3/en/#pluie)
+
+In the first 75 seconds, the exposed tyre lost **60%** of its starting load. The sheltered tyre lost **1.6%**. These measurements describe one in-game run. They do not measure grams or the percentage of visibly clean rubber.
+
+[Compare seven pairs of stills](https://l9v42.github.io/panorama-3/en/#pluie) &nbsp;·&nbsp; [Read the measurements](essais/pluie.md#english)
+
+## Four points of view
+
+| 00:16　In the cabin | 00:22　At the ford |
+|:---|:---|
+| [![View through the windscreen in the rain](carnet/petits/vitre.webp)](https://l9v42.github.io/panorama-3/en/#vue-vitre) | [![Local wake behind an off-roader in the shallows](carnet/petits/crique.webp)](https://l9v42.github.io/panorama-3/en/#vue-crique) |
+| **01:20　In the snow** | **01:58　Behind the wheel** |
+| [![Tracks through a snowy meadow](carnet/petits/foret.webp)](https://l9v42.github.io/panorama-3/en/#vue-foret) | [![Drivetrain mode and tyre pressures](carnet/petits/pression.webp)](https://l9v42.github.io/panorama-3/en/#vue-pression) |
+
+The film follows four vehicles across **Italy**. It features slow motion, sound design, synthetic English narration and English and French captions. [Watch the film and shorts](https://l9v42.github.io/panorama-3/en/#film)
+
+## What the tests show
+
+- **Snow.** Across nine fixed views, the visual change was detected as far as **4.67 km** from the vehicle. Detailed contacts remain local. [Method](essais/route.md#test-notes)
+- **Terrain.** In eight alternating trials the average number of terrain updates fell from **18.25 to 13.25**, a **27.4% reduction**. Depth varied between runs. This count cannot establish a frame rate gain. [Results](essais/terrain.md#english)
+- **Water and tracks.** The wake is local to the vehicle. Tracks use a finite memory budget within the current session. Instrument readings depend on the data supplied by the car.
+
+<details>
+<summary><strong>Reproduce the tests with an authorised installation</strong></summary>
+
+In single-player free roam, open **F9 → Sillage**. Start with the stock pickup on Italy. Compare a dry trail with soft ground set to wet. With snow on the ground, stop the snowfall and retrace your route. Turn digging off to restore the ground before leaving the map. Avoid saving an edited map in the world editor.
+
+</details>
+
+## Availability
+
+**Sales closed · €25 planned as a single payment.** The intended personal licence covers one Windows PC at a time, Panorama 3 updates and transfers on request. BeamNG.drive is sold separately. Test checkout delivers a separate demo. This repository contains documentation and media. It distributes no mod files or licence keys.
+
+[Follow development on Ko-fi](https://ko-fi.com/l9v40) · A donation does not reserve a licence.
+
+---
+
+© 2026 [l9v42](https://github.com/l9v42) for original contributions. Independent project, unaffiliated with BeamNG GmbH. [Privacy and credits](https://l9v42.github.io/panorama-3/en/informations.html) · [Unbounded · SIL OFL](unbounded-OFL.txt)

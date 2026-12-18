@@ -1,45 +1,65 @@
+[![Panorama 3 • Le film sur la piste d’Italy, 2 min 15](carnet/fiche-fr.jpg)](https://l9v42.github.io/panorama-3/#film)
+
+<p align="center">
+  <a href="https://l9v42.github.io/panorama-3/#film"><strong>Voir le film</strong></a>　  ·　  <a href="https://l9v42.github.io/panorama-3/#galerie">10 photos en jeu</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/#essais">Comparaisons</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/#licence">Disponibilité</a>　  ·　  <a href="README.en.md">English</a>
+</p>
+
 # Panorama 3 pour BeamNG.drive
 
-[Voir le film](https://l9v42.github.io/panorama-3/#film) · [Comparer les pneus sous la pluie](https://l9v42.github.io/panorama-3/#pluie) · [Licence et livraison](https://l9v42.github.io/panorama-3/#licence) · [English](https://l9v42.github.io/panorama-3/en/)
+Un pick-up traverse la terre, s’arrête sous la pluie, puis repart. Quel pneu se nettoie en premier ? Les traces sont-elles encore là au retour ? Ce carnet présente les essais de **Panorama 3**, un mod indépendant qui relie météo, état du sol et contact des roues.
 
-[![Tout-terrain dans les eaux peu profondes sur Italy](photos/cover.jpg)](https://l9v42.github.io/panorama-3/#film)
+**Version de développement** &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; BeamNG.drive 0.41 &nbsp;·&nbsp; Direct3D 12 &nbsp;·&nbsp; Français et anglais
 
-Ouvre **F9** sur Italy. Choisis l’orage, traverse un chemin meuble et arrête-toi face au vent. La pluie atteint-elle les deux pneus de la même façon ? Panorama 3 relie la météo, le contact des roues et les dépôts sur le véhicule. Ce dépôt documente les essais et les limites de la version de développement.
+## Dans les roues du pick-up
 
-## Au programme du film
+[![Départ du pick-up sur une piste sèche, projections visibles](carnet/poussiere.webp)](https://l9v42.github.io/panorama-3/#vue-poussiere)
 
-[Voir la présentation avec les chapitres et sous-titres](https://l9v42.github.io/panorama-3/#film) · 2 min 15 s · 24 images/s · voix anglaise de synthèse · sous-titres français et anglais. Toutes les prises du film sont issues de la nouvelle session avec quatre véhicules dans BeamNG.drive 0.41. Le montage comprend des ralentis et une création sonore.
+**00:32 · Piste sèche.** À l’accélération, les premiers grains passent derrière la roue. Plus loin, le nuage de poussière reste en suspension. [Revoir la séquence dans le carnet ↗](https://l9v42.github.io/panorama-3/#vue-poussiere)
 
-| Repère | Ce que montre la séquence |
-|---|---|
-| 00:09 | F9, orage et vue depuis le pare-brise |
-| 00:22 | Entrée dans l’eau et propagation locale du sillage |
-| 00:32 | Poussière, fumée sur asphalte, ornière et dépôts |
-| 01:02 | Deux pneus sous la pluie, puis inversion du vent |
-| 01:20 | Traces dans la neige et comparaison aérienne du littoral |
-| 01:39 | Huit essais de patinage, réglages d’image et labo |
-| 01:58 | Compteurs, transmission et pression des pneus |
+| 00:43　Sol meuble | 00:53　Dépôts |
+|:---|:---|
+| [![La roue arrière dans une ornière](carnet/petits/sillon.webp)](https://l9v42.github.io/panorama-3/#vue-sillon) | [![Le bas des portes et les roues après le passage](carnet/petits/depot.webp)](https://l9v42.github.io/panorama-3/#vue-depot) |
+| Le pneu patine. La grille du terrain limite le creusement sur les sols compatibles. | La terre se concentre sur le bas de caisse. Le résultat varie avec le véhicule. |
 
-Extraits du tournage · [La pluie change de côté](films/piste.mp4) · [De la poussière à la neige, format vertical](films/contact.mp4)
+## Deux pneus sous la même averse
 
-## Ce que les essais mesurent
+Le véhicule reste à l’arrêt. À **75 secondes**, on inverse le vent. La courbe représente la charge de terre simulée qui reste sur chaque pneu, rapportée à sa propre charge de départ.
 
-- [La pluie latérale](essais/pluie.md) a réduit la charge de terre simulée de 60 % sur le pneu exposé et de 1,6 % sur le pneu abrité en 75 s, pendant cet essai.
-- [Neuf vues fixes](essais/route.md) montrent la couche visuelle de neige à distance. Le détail des contacts reste local.
-- [Huit passages comparés](essais/terrain.md) ont demandé en moyenne 18,25 puis 13,25 interventions sur le terrain. La baisse de 27,4 % concerne ces interventions. Aucun gain de FPS ne peut se déduire de ce comptage.
+[![Essai de rinçage sur 116 secondes. À 75 s, il reste 40 % sur A et 98,4 % sur B. Après inversion, B tombe à 60,9 %.](carnet/pluie-fr.svg)](https://l9v42.github.io/panorama-3/#pluie)
 
-## Licence et livraison
+Sur les 75 premières secondes, le pneu exposé perd **60 %** de sa charge. L’autre en perd **1,6 %**. Ces valeurs viennent d’un essai en jeu. Elles ne mesurent ni une masse réelle en grammes ni la surface visuellement propre.
 
-**Vente en préparation · 25 € en un seul paiement.** Licence permanente prévue sur un PC Windows à la fois, mises à jour de Panorama 3 incluses et transfert sur demande. BeamNG.drive est vendu séparément.
+[Comparer les photos à sept instants](https://l9v42.github.io/panorama-3/#pluie) &nbsp;·&nbsp; [Consulter les relevés](essais/pluie.md)
 
-[Le point sur la disponibilité](https://l9v42.github.io/panorama-3/#licence) explique le parcours prévu. Deux commandes fictives Stripe ont donné deux codes distincts. Un kit de démonstration a été livré par téléchargement automatique et activé sous Windows. La vente réelle reste fermée. Ce dépôt contient les médias, les notes et l’annonce de version signée. Le lanceur et le mod commercial restent privés.
+## Quatre points de vue
 
-[Suivre les essais sur Ko-fi](https://ko-fi.com/l9v40). Un don ne donne pas accès au mod.
+| 00:16　Depuis l’habitacle | 00:22　Dans le gué |
+|:---|:---|
+| [![Visibilité au bord de l’eau sous la pluie](carnet/petits/vitre.webp)](https://l9v42.github.io/panorama-3/#vue-vitre) | [![Sillage local dans les eaux peu profondes](carnet/petits/crique.webp)](https://l9v42.github.io/panorama-3/#vue-crique) |
+| **01:20　Dans la neige** | **01:58　Au volant** |
+| [![Deux traces dans une prairie enneigée](carnet/petits/foret.webp)](https://l9v42.github.io/panorama-3/#vue-foret) | [![Transmission et pression des pneus sur le compteur](carnet/petits/pression.webp)](https://l9v42.github.io/panorama-3/#vue-pression) |
 
-## English
+Le film a été tourné sur **Italy**, avec quatre véhicules. Il comprend des ralentis, une création sonore, une voix anglaise de synthèse et des sous-titres français et anglais. [Film et formats courts](https://l9v42.github.io/panorama-3/#film)
 
-[Watch the film](https://l9v42.github.io/panorama-3/en/#film) · [Rain test](essais/pluie.md#english) · [Terrain results](essais/terrain.md#english) · [Distant snow](essais/route.md#test-notes) · [Licence and delivery](https://l9v42.github.io/panorama-3/en/#licence)
+## Ce que les essais permettent de dire
 
-An independent BeamNG.drive mod in development. The planned one-time price is **€25** for one Windows PC at a time, with a perpetual licence, Panorama 3 updates and transfers on request. The test checkout delivers a separate demo kit. Live sales are closed. Donations do not reserve a licence. Game sold separately.
+- **Neige.** Sur neuf vues fixes, le changement visuel a été détecté jusqu’à **4,67 km** du véhicule. Les contacts détaillés restent locaux. [Voir la méthode](essais/route.md)
+- **Terrain.** Sur huit essais alternés, la moyenne des demandes de mise à jour passe de **18,25 à 13,25**, soit **27,4 % de moins**. Les profondeurs varient entre les passages. On ne peut en déduire aucun gain de FPS. [Lire les huit résultats](essais/terrain.md)
+- **Eau et traces.** Le sillage se calcule au voisinage du véhicule. Les traces restent en mémoire dans la limite de la session et de la capacité disponible. Les instruments dépendent des données du véhicule.
 
-© 2026 l9v42. Projet indépendant sans affiliation avec BeamNG GmbH. Captures issues de BeamNG.drive. Police Unbounded sous [licence OFL](unbounded-OFL.txt).
+<details>
+<summary><strong>Reproduire les essais avec une installation autorisée</strong></summary>
+
+En conduite libre solo, ouvre **F9 → Sillage**. Commence sur Italy avec le pick-up de série. Compare une piste sèche et un sol meuble réglé sur humide. Dans la neige, coupe la chute en laissant la couche au sol. Reviens ensuite sur ta trajectoire. Désactive le creusement avant de quitter la carte pour restaurer le terrain. Évite de sauvegarder une carte modifiée dans l’éditeur.
+
+</details>
+
+## Disponibilité
+
+**Ventes fermées · 25 € prévus en un paiement.** La licence envisagée couvre une personne, un PC Windows à la fois, les mises à jour de Panorama 3 et le transfert sur demande. BeamNG.drive est vendu séparément. La caisse d’essai livre une démonstration distincte. Ce dépôt contient la documentation et les médias. Aucun fichier du mod ni aucune clé n’y est distribué.
+
+[Suivre les essais sur Ko-fi](https://ko-fi.com/l9v40) · Un don ne réserve aucune licence.
+
+---
+
+© 2026 [l9v42](https://github.com/l9v42) pour les contributions originales. Projet indépendant sans affiliation avec BeamNG GmbH. [Confidentialité et crédits](https://l9v42.github.io/panorama-3/informations.html) · [Unbounded · SIL OFL](unbounded-OFL.txt)
