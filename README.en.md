@@ -1,12 +1,12 @@
 [![Panorama 3 • Watch the 2 min 15 s film on Italy](carnet/fiche-en.jpg)](https://l9v42.github.io/panorama-3/en/#film)
 
 <p align="center">
-  <a href="https://l9v42.github.io/panorama-3/en/#serie"><strong>Watch the films</strong></a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#galerie">10 in-game stills</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#essais">Comparisons</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#discord">Discord · l9v4</a>　  ·　  <a href="README.md">Français</a>
+  <a href="https://l9v42.github.io/panorama-3/en/#serie"><strong>Watch the films</strong></a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#galerie">10 in-game stills</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#essais">Comparisons</a>　  ·　  <a href="https://discord.com/users/934121414829690920">Discord · l9v4</a>　  ·　  <a href="README.md">Français</a>
 </p>
 
 # Panorama 3 for BeamNG.drive
 
-**Want to try Panorama 3?** [Add me on Discord](https://discord.com/channels/@me) as **`l9v4`**. I’ll send you the files for free in a private message. [How to find me](https://l9v42.github.io/panorama-3/en/#discord)
+**Want to try Panorama 3?** [Add me on Discord](https://discord.com/users/934121414829690920) as **`l9v4`**. I’ll send you the files for free in a private message. [How to find me](https://l9v42.github.io/panorama-3/en/#discord)
 
 A pickup crosses dirt, stops in the rain and sets off again. Which tyre clears first? Are its tracks still there on the return trip? These field notes document **Panorama 3**, an independent mod connecting weather, ground conditions and wheel contact.
 
@@ -76,7 +76,7 @@ In single-player free roam, open **F9 → Sillage**. Start with the stock pickup
 
 ## Get the mod
 
-In [Discord](https://discord.com/channels/@me), open **Friends → Add Friend** and enter `l9v4`. Once accepted, send me a message like “Hi, I’d like to try Panorama 3 in BeamNG.drive”. I’ll send the files to you privately. Send me the request created by the launcher in private and I’ll give you your free key.
+[Open my Discord profile](https://discord.com/users/934121414829690920) and send a friend request. If the profile won’t open, go to **Friends → Add Friend** and enter `l9v4`. Once I accept, send me a message like “Hi, I’d like to try Panorama 3 in BeamNG.drive”. I’ll send the files to you privately. Send me the request created by the launcher in private and I’ll give you your free key.
 
 [**From Discord to the trail · 35 s**](https://l9v42.github.io/panorama-3/en/guide.html#demarrer) &nbsp;·&nbsp; See the three launcher screens and how to verify your copy.
 
