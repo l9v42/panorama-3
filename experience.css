@@ -1,0 +1,26 @@
+.extras{margin-top:clamp(20px,2.4vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.3vw,24px)}
+.extras a{display:flex;gap:clamp(12px,1.3vw,22px);align-items:center;padding-top:20px;border-top:1px solid var(--line);line-height:1.32}
+.extras img{max-width:29%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.extras span{display:grid;gap:.45em}
+.extras em{font:500 clamp(13px,1vw,15px)/1.3 var(--mono);color:var(--accent)}
+.extras b{color:var(--paper);font:500 clamp(16px,1.29vw,22px)/1.34 var(--font);letter-spacing:-.03em}
+.extras a:hover b{text-decoration:underline;text-underline-offset:.2em}
+.rain-choice,.rain-clock{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rain-choice{justify-content:flex-start;border-block:1px solid var(--line);margin-bottom:20px}
+.rain-choice button,.rain-clock button{background:transparent;color:var(--paper);font:600 clamp(14px,1.15vw,18px)/1.35 "Segoe UI",sans-serif;border:0;cursor:pointer;padding:14px 6px;min-height:44px}
+.rain-choice button{border-bottom:3px solid transparent}
+.rain-choice button[aria-pressed=true]{border-bottom-color:var(--accent);color:var(--accent)}
+.rain-choice button:hover,.rain-clock button:hover{color:var(--accent)}
+.rain-choice span{font-size:.77em;vertical-align:1px}
+.rain-clock{font:500 14px/1.35 var(--mono);color:var(--mute);gap:4px 8px;padding-block:6px}
+.rain-clock button{color:var(--accent);padding:10px 0;text-decoration:underline;text-underline-offset:4px}
+#film-pluie{margin:0 auto;scroll-margin-block:24px 58px;width:100%;background:#090c0c}
+#averse{margin:0 auto;aspect-ratio:16/9;max-width:min(100%,125svh);max-height:71svh;object-fit:contain}
+#averse.portrait{aspect-ratio:9/16;max-width:min(100%,39svh)}
+.rain .rain-copy{margin-top:18px;border-top:1px solid var(--line);padding:14px 0;color:var(--mute)}
+.rain-copy summary{width:fit-content;cursor:pointer;color:var(--paper);font-size:16px}
+.rain-copy p{max-width:70ch;line-height:1.6;margin-top:1em}
+.rain-copy a{display:inline-block;margin-top:1em;color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:850px){.extras{grid-template-columns:1fr;gap:14px}.extras a{padding-top:14px}.extras img{max-width:126px;width:31%}.extras b{font-size:16px}.rain-choice button,.rain-clock button{font-size:15px}.rain-choice{margin-bottom:16px}}
+@media(max-width:420px){.extras em{font-size:12px}.extras b{font-size:14px}.rain-choice{gap:8px}.rain-choice button{font-size:14px;padding:13px 1px}.rain-clock{font-size:12px}.rain-clock button{font-size:14px}}
+@media(max-width:350px){.rain-choice button{font-size:13px}.rain-clock{font-size:12px}.rain-clock button{font-size:13px}}

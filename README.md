@@ -41,6 +41,8 @@ Clique sur une image pour ouvrir l’épisode. Les quatre vidéos sont en 1080p 
 
 ## Deux pneus sous la même averse
 
+[**Regarder l’essai commenté · 39 s**](https://l9v42.github.io/panorama-3/#film-pluie) &nbsp;·&nbsp; Sept pauses, deux pneus, un changement de vent. Choisis un instant du jeu dans le film pour comparer les deux photos qui ont servi au relevé.
+
 Le véhicule reste à l’arrêt. À **75 secondes**, on inverse le vent. La courbe représente la charge de terre simulée qui reste sur chaque pneu, rapportée à sa propre charge de départ.
 
 [![Essai de rinçage sur 116 secondes. À 75 s, il reste 40 % sur A et 98,4 % sur B. Après inversion, B tombe à 60,9 %.](carnet/pluie-fr.svg)](https://l9v42.github.io/panorama-3/#pluie)

@@ -41,6 +41,8 @@ Select a still to open a film. All four are in 1080p with English narration, ori
 
 ## Two tyres in the same shower
 
+[**Watch the narrated test · 39 s**](https://l9v42.github.io/panorama-3/en/#film-pluie) &nbsp;·&nbsp; Seven stops, two tyres, one change of wind. Choose an in-game time in the film to compare the two photographs for that reading.
+
 The truck stays parked. The wind reverses at **75 seconds**. Each line shows how much simulated dirt remains relative to that tyre’s starting load.
 
 [![Over 116 seconds. At 75 seconds tyre A holds 40% and B holds 98.4%. After the reversal B falls to 60.9%.](carnet/pluie-en.svg)](https://l9v42.github.io/panorama-3/en/#pluie)
