@@ -76,6 +76,10 @@ En conduite libre solo, ouvre **F9 → Sillage**. Commence sur Italy avec le pic
 
 Dans [Discord](https://discord.com/channels/@me), ouvre **Amis → Ajouter** et saisis `l9v4`. Après acceptation, écris-moi simplement « Salut, j’aimerais essayer Panorama 3 sur BeamNG.drive ». Je t’enverrai les fichiers en privé. Le lanceur crée une demande à me renvoyer en privé pour recevoir ta clé gratuite.
 
+[**De Discord à la piste · 35 s**](https://l9v42.github.io/panorama-3/guide.html#demarrer) &nbsp;·&nbsp; Les trois écrans du lanceur et comment vérifier le fichier reçu.
+
+[![De Discord à la piste](carnet/premier-tour.webp)](https://l9v42.github.io/panorama-3/guide.html#demarrer)
+
 Ce dépôt contient la vitrine, les films et les résultats des essais. Le mod et son code restent privés.
 
 ---

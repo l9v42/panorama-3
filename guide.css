@@ -100,3 +100,20 @@ footer .wrap span{margin-right:auto}
  footer .wrap{flex-direction:column;align-items:start}
 }
 @media(max-width:360px){.frames span{font-size:10px}.frames b{font-size:13px}nav{gap:9px;font-size:12px}.lang{padding-left:8px;font-size:11px}.telemetry{padding:12px 7px}.telemetry output{font-size:13px}}
+#demarrer{padding-bottom:0}
+#demarrer video{display:block;width:100%;height:auto;max-height:73svh;aspect-ratio:16/9;object-fit:contain;background:#090909;border:1px solid #ffffff20}
+#demarrer details{margin:18px 0}
+#demarrer details summary{font-size:clamp(16px,1.42vw,21px)}
+#demarrer details code{display:block;overflow-wrap:anywhere;user-select:all;font:15px/1.6 var(--mono);color:var(--accent);margin:1em 0}
+.firstlap{display:grid;grid-template-columns: .82fr 1.18fr;gap:clamp(28px,5vw,97px);align-items:start;margin:clamp(40px,6.3vw,100px) 0}
+.firstlap>*{min-width:0}
+.firstlap h3{margin-top:20px}
+.firstlap .ref{margin:10px 0 23px}
+.firstlap .choices img{aspect-ratio:1728/1272;border:1px solid #fff2}
+.firstlap .choices a{display:block;cursor:zoom-in}
+.firstlap .choices p{margin-block:18px}
+.firstlap .choices figcaption{display:flex;flex-wrap:wrap}
+.firstlap .choices figcaption button{padding:9px 14px}
+#demarrer+.outro{border-top:1px solid #ffffff35}
+@media(max-width:900px){.firstlap{grid-template-columns:1fr}.firstlap .choices{grid-row:1}}
+@media(max-width:550px){.firstlap .choices figcaption{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.firstlap .choices figcaption button{padding:7px 2px;font-size:clamp(11px,3vw,14px)}}

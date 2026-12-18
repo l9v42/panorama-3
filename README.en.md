@@ -76,6 +76,10 @@ In single-player free roam, open **F9 → Sillage**. Start with the stock pickup
 
 In [Discord](https://discord.com/channels/@me), open **Friends → Add Friend** and enter `l9v4`. Once accepted, send me a message like “Hi, I’d like to try Panorama 3 in BeamNG.drive”. I’ll send the files to you privately. Send me the request created by the launcher in private and I’ll give you your free key.
 
+[**From Discord to the trail · 35 s**](https://l9v42.github.io/panorama-3/en/guide.html#demarrer) &nbsp;·&nbsp; See the three launcher screens and how to verify your copy.
+
+[![From Discord to the trail](carnet/premier-tour.webp)](https://l9v42.github.io/panorama-3/en/guide.html#demarrer)
+
 This repository hosts the site, films and test results. The mod and its source stay private.
 
 ---
