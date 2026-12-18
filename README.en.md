@@ -1,7 +1,7 @@
 [![Panorama 3 • Watch the 2 min 15 s film on Italy](carnet/fiche-en.jpg)](https://l9v42.github.io/panorama-3/en/#film)
 
 <p align="center">
-  <a href="https://l9v42.github.io/panorama-3/en/#film"><strong>Watch the film</strong></a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#galerie">10 in-game stills</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#essais">Comparisons</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#discord">Discord · l9v4</a>　  ·　  <a href="README.md">Français</a>
+  <a href="https://l9v42.github.io/panorama-3/en/#serie"><strong>Watch the films</strong></a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#galerie">10 in-game stills</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#essais">Comparisons</a>　  ·　  <a href="https://l9v42.github.io/panorama-3/en/#discord">Discord · l9v4</a>　  ·　  <a href="README.md">Français</a>
 </p>
 
 # Panorama 3 for BeamNG.drive
@@ -11,6 +11,22 @@
 A pickup crosses dirt, stops in the rain and sets off again. Which tyre clears first? Are its tracks still there on the return trip? These field notes document **Panorama 3**, an independent mod connecting weather, ground conditions and wheel contact.
 
 **Development build** &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; BeamNG.drive 0.41 &nbsp;·&nbsp; Direct3D 12 &nbsp;·&nbsp; English and French
+
+## Four short films from the trail
+
+Select a still to open a film. All four are in 1080p with English narration, original sound design and captions in French and English.
+
+| **Under the tyre** · 30 s | **At the waterline** · 27 s |
+|:--|:--|
+| [![Dirt on the rear tyre of a blue pickup.](carnet/film-empreinte.webp)](https://l9v42.github.io/panorama-3/en/#film-empreinte) | [![The pickup kicks up two fans of spray as it enters the bay.](carnet/film-gue.webp)](https://l9v42.github.io/panorama-3/en/#film-gue) |
+| Two runs on the same trail. [Notes ↗](https://l9v42.github.io/panorama-3/en/guide.html#empreinte) | From first contact to wake. [Notes ↗](https://l9v42.github.io/panorama-3/en/guide.html#gue) |
+
+| **Snow from above** · 27 s | **Behind the wheel** · 27 s |
+|:--|:--|
+| [![Twin tracks behind a pickup in snow.](carnet/film-altitude.webp)](https://l9v42.github.io/panorama-3/en/#film-altitude) | [![The cockpit with tyre pressures around the drivetrain.](carnet/film-compteurs.webp)](https://l9v42.github.io/panorama-3/en/#film-compteurs) |
+| From tyre marks to the island skyline. [Notes ↗](https://l9v42.github.io/panorama-3/en/guide.html#altitude) | Pressure, speed and drivetrain. [Notes ↗](https://l9v42.github.io/panorama-3/en/guide.html#compteurs) |
+
+**A frame at a time.** Step through 124 frames of the blue pickup entering the water. Compare game speed and elapsed time with the position of the tyres. [Explore the crossing](https://l9v42.github.io/panorama-3/en/guide.html#gue) · [Speed data](essais/passage.csv) · [Read all four transcripts](https://l9v42.github.io/panorama-3/en/guide.html#textes)
 
 ## Following the pickup
 
@@ -58,7 +74,7 @@ In single-player free roam, open **F9 → Sillage**. Start with the stock pickup
 
 ## Get the mod
 
-In [Discord](https://discord.com/channels/@me), open **Friends → Add Friend** and enter `l9v4`. Once accepted, send me a message like “Hi, I’d like to try Panorama 3 in BeamNG.drive”. I’ll send the files to you privately. You can also [follow the project on Ko-fi](https://ko-fi.com/l9v40).
+In [Discord](https://discord.com/channels/@me), open **Friends → Add Friend** and enter `l9v4`. Once accepted, send me a message like “Hi, I’d like to try Panorama 3 in BeamNG.drive”. I’ll send the files to you privately. Send me the request created by the launcher in private and I’ll give you your free key.
 
 This repository hosts the site, films and test results. The mod and its source stay private.
 
