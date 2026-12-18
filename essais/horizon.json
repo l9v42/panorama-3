@@ -1,0 +1,400 @@
+{
+  "schema": 1,
+  "game": "BeamNG.drive 0.41",
+  "build": "9fe6b2916abd",
+  "map": "Italy",
+  "date": "2026-12-18",
+  "api": "Direct3D 12",
+  "pixels": [
+    2560,
+    1421
+  ],
+  "units": "Distance in metres from the parked vehicle",
+  "probes": [
+    75,
+    43
+  ],
+  "images": [
+    {
+      "file": "horizon-snow.webp",
+      "sourcePngSHA256": "A6C2433B736BE62CB3BDADD8F0FFC7CD5F279AFD97C81F13D921546EE149FB14",
+      "webpSHA256": "1E33331897087096AA68848CE7AA14D027D31AA4C553DA80D70EA2B70837DF30"
+    },
+    {
+      "file": "horizon-dry.webp",
+      "sourcePngSHA256": "AFCDE2825A81A7AAC31B1FBD4EDB2741B5BFD1C55B01DF43F51A47BCB1F2BC3D",
+      "webpSHA256": "66BC78076DF852959FB6AF8C64C6AAF7A85428CB0FDBBF43C1A8B8D697910502"
+    },
+    {
+      "file": "horizon-wet.webp",
+      "sourcePngSHA256": "1948A2F5DCC941331A1C5A487F14B833B2888F868ED2169568B403328EC013EC",
+      "webpSHA256": "8B2177BC19603DA09B07658D44112E4B472066B168B09503E3F8989337222AFC"
+    }
+  ],
+  "snow": {
+    "totals": {
+      "stable": {
+        "samples": 4111,
+        "detected": 4079,
+        "farthestM": 4670
+      },
+      "over1500m": {
+        "samples": 3980,
+        "detected": 3949,
+        "farthestM": 4670
+      },
+      "over3000m": {
+        "samples": 1583,
+        "detected": 1573,
+        "farthestM": 4670
+      }
+    },
+    "views": [
+      {
+        "view": 9,
+        "stable": {
+          "samples": 347,
+          "detected": 344,
+          "farthestM": 3877
+        },
+        "over1500m": {
+          "samples": 347,
+          "detected": 344,
+          "farthestM": 3877
+        },
+        "over3000m": {
+          "samples": 76,
+          "detected": 76,
+          "farthestM": 3877
+        }
+      },
+      {
+        "view": 1,
+        "stable": {
+          "samples": 900,
+          "detected": 894,
+          "farthestM": 3355
+        },
+        "over1500m": {
+          "samples": 776,
+          "detected": 770,
+          "farthestM": 3355
+        },
+        "over3000m": {
+          "samples": 9,
+          "detected": 9,
+          "farthestM": 3355
+        }
+      },
+      {
+        "view": 2,
+        "stable": {
+          "samples": 8,
+          "detected": 7,
+          "farthestM": 1598
+        },
+        "over1500m": {
+          "samples": 1,
+          "detected": 1,
+          "farthestM": 1598
+        },
+        "over3000m": {
+          "samples": 0,
+          "detected": 0,
+          "farthestM": 0
+        }
+      },
+      {
+        "view": 3,
+        "stable": {
+          "samples": 27,
+          "detected": 27,
+          "farthestM": 3004
+        },
+        "over1500m": {
+          "samples": 27,
+          "detected": 27,
+          "farthestM": 3004
+        },
+        "over3000m": {
+          "samples": 1,
+          "detected": 1,
+          "farthestM": 3004
+        }
+      },
+      {
+        "view": 4,
+        "stable": {
+          "samples": 876,
+          "detected": 876,
+          "farthestM": 3437
+        },
+        "over1500m": {
+          "samples": 876,
+          "detected": 876,
+          "farthestM": 3437
+        },
+        "over3000m": {
+          "samples": 104,
+          "detected": 104,
+          "farthestM": 3437
+        }
+      },
+      {
+        "view": 5,
+        "stable": {
+          "samples": 554,
+          "detected": 553,
+          "farthestM": 4040
+        },
+        "over1500m": {
+          "samples": 554,
+          "detected": 553,
+          "farthestM": 4040
+        },
+        "over3000m": {
+          "samples": 554,
+          "detected": 553,
+          "farthestM": 4040
+        }
+      },
+      {
+        "view": 6,
+        "stable": {
+          "samples": 365,
+          "detected": 361,
+          "farthestM": 4670
+        },
+        "over1500m": {
+          "samples": 365,
+          "detected": 361,
+          "farthestM": 4670
+        },
+        "over3000m": {
+          "samples": 365,
+          "detected": 361,
+          "farthestM": 4670
+        }
+      },
+      {
+        "view": 7,
+        "stable": {
+          "samples": 473,
+          "detected": 470,
+          "farthestM": 3960
+        },
+        "over1500m": {
+          "samples": 473,
+          "detected": 470,
+          "farthestM": 3960
+        },
+        "over3000m": {
+          "samples": 286,
+          "detected": 284,
+          "farthestM": 3960
+        }
+      },
+      {
+        "view": 8,
+        "stable": {
+          "samples": 561,
+          "detected": 547,
+          "farthestM": 3871
+        },
+        "over1500m": {
+          "samples": 561,
+          "detected": 547,
+          "farthestM": 3871
+        },
+        "over3000m": {
+          "samples": 188,
+          "detected": 185,
+          "farthestM": 3871
+        }
+      }
+    ]
+  },
+  "wet": {
+    "totals": {
+      "stable": {
+        "samples": 5841,
+        "detected": 5489,
+        "farthestM": 4670
+      },
+      "over1500m": {
+        "samples": 4567,
+        "detected": 4324,
+        "farthestM": 4670
+      },
+      "over3000m": {
+        "samples": 1740,
+        "detected": 1704,
+        "farthestM": 4670
+      }
+    },
+    "views": [
+      {
+        "view": 9,
+        "stable": {
+          "samples": 336,
+          "detected": 312,
+          "farthestM": 3877
+        },
+        "over1500m": {
+          "samples": 336,
+          "detected": 312,
+          "farthestM": 3877
+        },
+        "over3000m": {
+          "samples": 76,
+          "detected": 65,
+          "farthestM": 3877
+        }
+      },
+      {
+        "view": 1,
+        "stable": {
+          "samples": 519,
+          "detected": 327,
+          "farthestM": 2947
+        },
+        "over1500m": {
+          "samples": 435,
+          "detected": 288,
+          "farthestM": 2947
+        },
+        "over3000m": {
+          "samples": 5,
+          "detected": 0,
+          "farthestM": 0
+        }
+      },
+      {
+        "view": 2,
+        "stable": {
+          "samples": 1320,
+          "detected": 1237,
+          "farthestM": 1703
+        },
+        "over1500m": {
+          "samples": 130,
+          "detected": 111,
+          "farthestM": 1703
+        },
+        "over3000m": {
+          "samples": 0,
+          "detected": 0,
+          "farthestM": 0
+        }
+      },
+      {
+        "view": 3,
+        "stable": {
+          "samples": 552,
+          "detected": 549,
+          "farthestM": 3369
+        },
+        "over1500m": {
+          "samples": 552,
+          "detected": 549,
+          "farthestM": 3369
+        },
+        "over3000m": {
+          "samples": 15,
+          "detected": 15,
+          "farthestM": 3369
+        }
+      },
+      {
+        "view": 4,
+        "stable": {
+          "samples": 960,
+          "detected": 954,
+          "farthestM": 3437
+        },
+        "over1500m": {
+          "samples": 960,
+          "detected": 954,
+          "farthestM": 3437
+        },
+        "over3000m": {
+          "samples": 114,
+          "detected": 113,
+          "farthestM": 3437
+        }
+      },
+      {
+        "view": 5,
+        "stable": {
+          "samples": 608,
+          "detected": 606,
+          "farthestM": 4040
+        },
+        "over1500m": {
+          "samples": 608,
+          "detected": 606,
+          "farthestM": 4040
+        },
+        "over3000m": {
+          "samples": 608,
+          "detected": 606,
+          "farthestM": 4040
+        }
+      },
+      {
+        "view": 6,
+        "stable": {
+          "samples": 397,
+          "detected": 391,
+          "farthestM": 4670
+        },
+        "over1500m": {
+          "samples": 397,
+          "detected": 391,
+          "farthestM": 4670
+        },
+        "over3000m": {
+          "samples": 397,
+          "detected": 391,
+          "farthestM": 4670
+        }
+      },
+      {
+        "view": 7,
+        "stable": {
+          "samples": 513,
+          "detected": 501,
+          "farthestM": 3922
+        },
+        "over1500m": {
+          "samples": 513,
+          "detected": 501,
+          "farthestM": 3922
+        },
+        "over3000m": {
+          "samples": 316,
+          "detected": 310,
+          "farthestM": 3922
+        }
+      },
+      {
+        "view": 8,
+        "stable": {
+          "samples": 636,
+          "detected": 612,
+          "farthestM": 3910
+        },
+        "over1500m": {
+          "samples": 636,
+          "detected": 612,
+          "farthestM": 3910
+        },
+        "over3000m": {
+          "samples": 209,
+          "detected": 204,
+          "farthestM": 3910
+        }
+      }
+    ]
+  }
+}
